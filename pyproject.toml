@@ -7,3 +7,15 @@ requires = [
     "numpy ~= 1.17"
 ]
 build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "cython>=3.2.3",
+    "numpy>=2.4.0",
+    "setuptools>=80.9.0",
+    "versioneer>=0.29",
+    "wheel>=0.45.1",
+]
+[project]
+name="Amulet-Map-Editor"
+version="0.0.1"
