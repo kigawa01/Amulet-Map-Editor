@@ -14,6 +14,8 @@ on:
 
 jobs:
   unittests:
+    # Windows runners only exist on GitHub; Forgejo's runner would queue forever.
+    if: github.server_url == 'https://github.com'
     runs-on: windows-latest
     strategy:
       matrix:
